@@ -82,7 +82,7 @@ SOC2_CRITERIA: Dict[str, str] = {
     "CC6.2": "Logical and Physical Access - Credentials and access provisioning",
     "CC6.3": "Logical and Physical Access - Role-based access and least privilege",
     "CC6.6": "Logical and Physical Access - Security of system boundaries",
-    "CC6.7": "Logical and Physical Access - Encryption of data in transit",
+    "CC6.7": "Logical and Physical Access - Restriction and protection of information during transmission, movement, or removal",
     "CC6.8": "Logical and Physical Access - Prevention of malicious software",
     "CC7.1": "System Operations - Detection of changes and anomalies",
     "CC7.2": "System Operations - Monitoring of system components",

@@ -132,6 +132,7 @@ def check_password_policy(session: boto3.Session, report: AuditReport) -> None:
             issues.append("Numbers not required")
         if not require_symbols:
             issues.append("Symbols not required")
+        # Note: Aligns with CIS/PCI DSS prescriptive requirements. NIST SP 800-63B recommends against mandatory periodic rotation unless compromise is suspected.
         if max_age == 0 or max_age > 90:
             issues.append(f"Max password age: {max_age} days (recommend <= 90)")
 

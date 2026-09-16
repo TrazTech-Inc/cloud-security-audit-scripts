@@ -324,6 +324,7 @@ def check_password_policy(iam, report: AuditReport) -> None:
         if not policy.get("RequireSymbols", False):
             issues.append("Symbols not required")
         max_age = policy.get("MaxPasswordAge", 0)
+        # Note: Aligns with CIS/PCI DSS prescriptive requirements. NIST SP 800-63B recommends against mandatory periodic rotation unless compromise is suspected.
         if max_age == 0 or max_age > 90:
             issues.append(f"Max age {max_age} days (recommend <=90)")
         reuse = policy.get("PasswordReusePrevention", 0)
